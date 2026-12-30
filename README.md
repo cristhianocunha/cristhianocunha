@@ -1,19 +1,20 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0EF2F7&width=435&lines=BEM+VINDO!)](https://git.io/typing-svg)
-- 👀 I’m interested in PHP, Docker, Linux, Laravel
-- 🌱 I’m currently learning PHP
-- 📫 How to reach me cristhiano.cunha@gmail.com
+# Olá, eu sou o Cristhiano Cunha 👋
 
-# 📊 GitHub Stats:
+**Desenvolvedor Júnior III na Addsales** · **Orientador e tutor EaD na UEMA**
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=cristhianocunha&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Formado em Ciência da Computação, divido meu tempo entre o desenvolvimento de software e a docência.
 
+- 💼 **Desenvolvimento:** Desenvolvedor Júnior III na Addsales
+- 🎓 **Docência:** orientador de TCC e mediador pedagógico (tutor EaD) no curso de Análise e Desenvolvimento de Sistemas da UEMA
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cristhianocunha) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/cristhiano-cunha)
+## 💻 Tecnologias
 
-# 💻 Tech Stack:
-![PHP](https://img.shields.io/badge/php-3670A0?style=for-the-badge&logo=php&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/sql-%23FF9900.svg?style=for-the-badge&logo=sql-aws&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-%23092E20.svg?style=for-the-badge&logo=Laravel&logoColor=white) 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+## 📫 Contato
 
-<div>
-
+[LinkedIn](https://linkedin.com/in/cristhiano-cunha) · [Instagram](https://instagram.com/cristhianocunha) · [E-mail](mailto:cristhiano.cunha@gmail.com)
